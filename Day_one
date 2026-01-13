@@ -1,0 +1,42 @@
+# Getting back
+print("Day 1: I am back.")
+print(" Goal: Google-level internship opportunity")
+
+# Simple variable
+name = "Lydia"
+hours_per_day = 10
+field = "AI Engineer"
+
+print(f"My name is {name}.")
+print(f"I will study {hours_per_day} hours per day.")
+print(f"My target field is {field}.")
+
+def study_plan(days):
+    return days * 10
+days = 365
+total_hours = study_plan(days)
+print(f"I will study approximately {total_hours} hours.")
+
+# Problem solving techniques (Very important topic)
+def even_or_odd(n):
+    if n % 2 == 0:
+        return "Even"
+    else:
+        return "Odd"
+
+print(even_or_odd(490))
+
+#Backend Technologies
+users = ["Lydia", "Meron", "Sara"]
+
+def user_exists(username):
+    if username in users:
+        return "Users exists"
+    else:
+        return "User not found"
+
+print(user_exists("Saba"))
+ # Day_one_done
+
+
+
